@@ -1,0 +1,27 @@
+{
+  "name": "html-template-creator",
+  "version": "1.0.0",
+  "description": "A skill for creating HTML templates with plain CSS and vanilla JavaScript",
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "template",
+    "frontend",
+    "web-development"
+  ],
+  "author": "Assistant",
+  "license": "MIT",
+  "skill": {
+    "entry": "SKILL.md",
+    "assets": [
+      "assets/**/*"
+    ],
+    "scripts": [
+      "scripts/**/*"
+    ],
+    "references": [
+      "references/**/*"
+    ]
+  }
+}
